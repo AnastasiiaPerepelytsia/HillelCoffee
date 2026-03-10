@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./css/reset.css" />
+    <link rel="stylesheet" href="./css/fonts.css" />
+    <link rel="stylesheet" href="./css/variables.css" />
+    <link rel="stylesheet" href="./css/global.css" />
+    <link rel="stylesheet" href="./css/home.css">
+    <title>Hillel Coffee | Our Menu</title>
+  </head>
+  <body>
+    <header class="header">
+      <div class="container">
+        <div class="header__wrapper">
+          <a class="logo" href="#">Coffee</a>
+          <div class="header__menu">
+            <nav class="menu">
+              <ul class="menu__list">
+                <li class="menu__item">
+                  <a href="#">Home</a>
+                </li>
+                <li class="menu__item">
+                  <a href="#">Story</a>
+                </li>
+                <li class="menu__item menu__item--active">
+                  <a href="#">Menu</a>
+                </li>
+                <li class="menu__item">
+                  <a href="#">Space</a>
+                </li>
+                <li class="menu__item">
+                  <a href="#">Community</a>
+                </li>
+                <li class="menu__item">
+                  <a href="#">News</a>
+                </li>
+              </ul>
+            </nav>
+
+            <button class="button contained">Cart(2)</button>
+            <button class="button outlined">Sign in</button>
+          </div>
+        </div>
+      </div>
+    </header>
+    <main>
+      <section class="hero">
+        <div class="container">
+          <h1>Our Menu</h1>
+          <p>
+            IMAJI Coffee provides a variety of high quality coffee and drinks
+            and flavors that are suitable for you to support and cheer up your
+            day. We also provide coffee to accompany you at home along with the
+            equipment.
+          </p>
+        </div>
+      </section>
+
+      <section class="search">
+        <div class="container">
+          <div class="form-element">
+            <div class="form-element__header">
+              <label for="search">Search</label>
+              <button class="clear-button">Clear</button>
+            </div>
+            <div class="search-input__wrapper">
+              <input
+                class="form-element__input search-input"
+                type="text"
+                id="search"
+                name="search"
+                placeholder="Enter keyword"
+              />
+              <!-- <img src="./assets/icons/search.svg" class="search-input__icon" /> -->
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="categories">
+        <div class="categories__list">
+          <button class="categories__item">Coffee and baverage</button>
+          <button class="categories__item active">Food and snack</button>
+          <button class="categories__item">Imaji coffee at home</button>
+        </div>
+      </section>
+
+      <section class="products">
+        <div class="container">
+          <ul class="products__list">
+            <li class="card-product">
+              <div class="card-product__image-wrapper">
+                <div class="card-product__label card-product__label--sale">Sale</div>
+                <!-- <picture>
+                  <img
+                    src="./images/product@1x.jpg"
+                    srcset="./images/product@1x.jpg, ./images/product@2x.jpg 2x"
+                    class="card-product__image"
+                  />
+                </picture> -->
+              </div>
+              <h5 class="card-product__title">Chocolate croissant</h5>
+              <p class="card-product__delivery">Only at Cafe and Delivery</p>
+              <div class="card-product__price">
+                <div class="card-product__current-price">$5.00</div>
+                <div class="card-product__old-price">$6.00</div>
+              </div>
+              <p class="card-product__discount">Get 20% Off in App</p>
+            </li>
+          </ul>
+
+          <div class="products__button-wrapper">
+            <button class="button outlined">Load More</button>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="container">
+        <div class="footer__contacts">
+          <h3>Our Location</h3>
+          <ul class="contacts__list">
+            <li>Jl. Bangkringan No 19, RT.11/RW.2, Kota Surabaya, 60124</li>
+            <li>
+              Customer Service
+              <a href="tel:+6282-2876-6862">+62 82-2876-6862</a>
+            </li>
+            <li>
+              We Are Open from Sun - Mon <time>10 AM</time> - <time>22 PM</time>
+            </li>
+          </ul>
+        </div>
+        <div class="footer__socials">
+          <ul class="social__links">
+            <li>
+              <a href="#">
+                <img src="./assets/icons/spotify.svg" alt="spotify" />
+              </a>
+            </li>
+             <li>
+              <a href="#">
+                <img src="./assets/icons/instagram.svg" alt="instagram" />
+              </a>
+            </li>
+             <li>
+              <a href="#">
+                <img src="./assets/icons/tiktok.svg" alt="tiktok" />
+              </a>
+            </li>
+             <li>
+              <a href="#">
+                <img src="./assets/icons/youtube.svg" alt="youtube" />
+              </a>
+            </li>
+             <li>
+              <a href="#">
+                <img src="./assets/icons/twitter.svg" alt="twitter" />
+              </a>
+            </li>
+             <li>
+              <a href="#">
+                <img src="./assets/icons/telegram.svg" alt="telegram" />
+              </a>
+            </li>
+          </ul>
+        </div>
+        <div class="footer__copyright">
+          <p>© 2023 IMAJI COFFEE, All rights reserved</p>
+          <p>Terms and Conditions | Privacy Policy</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

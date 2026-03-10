@@ -1,0 +1,18 @@
+:root {
+  --primary: #a27b5c;
+  --primary-00: #FCF7EF;
+
+  --primary-10: #6c523d;
+  --primary-20: #36291f;
+
+  --main-color: #121212;
+  --light-color: #ffffff;
+
+  --red: #f14c35;
+
+  --grey: #7f7f7f;
+  --grey-neutral: #e3e3e3;
+
+  --basic-font-size: 16px;
+  --basic-font-family: "DMSans";
+}
